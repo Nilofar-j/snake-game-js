@@ -42,7 +42,7 @@ function nextTick() {
             drawSnake();
             checkGameOver();
             nextTick();
-        }, 350);
+        }, 300);
     } else {
         displayGameOver();
     };
