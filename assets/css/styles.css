@@ -1,41 +1,66 @@
-body {
-    width: 900px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: auto;
-    height: 100vh;
-}
+ /* ریست همه چیز */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
 
-#gameContainer {
-    text-align: center;
-    display: flex;
-    flex-direction: row;
-    gap: 50px;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 90%;
-    padding: 20px;
-    background-color: rgba(34, 34, 129, 0.491);
-}
+ body {
+     width: 100%;
+     height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background-image: url("../images/snake-game-1680-x-1050-background-6syqer1fr6oahe0b.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     overflow: hidden;
+     font-family: "Permanent Marker", cursive;
+ }
 
-#gameBoard {
-    border: 3px solid;
-    background-color: #eee;
-}
+ #gameContainer {
+     text-align: center;
+ }
 
-#scoreText {
-    font-family: "Permanent Marker", cursive;
-    font-size: 100px;
-}
+ #gameBoard {
+     width: 400px;
+     height: 400px;
+     background-color: rgba(255, 255, 255, 0.1);
+     border: 3px solid black;
+     position: relative;
+     margin: 20px auto;
+ }
 
-#resetBtn {
-    font-family: "Permanent Marker", cursive;
-    width: 100px;
-    font-size: 22px;
-    height: 50px;
-    border: 4px solid;
-    border-radius: 15px;
-    cursor: pointer;
-}
+ #scoreText {
+     font-size: 1.5rem;
+     margin-bottom: 10px;
+     color: white;
+ }
+
+ #resetBtn {
+     font-family: "Permanent Marker", cursive;
+     width: 120px;
+     font-size: 22px;
+     border-radius: 13px;
+     padding: 10px;
+     cursor: pointer;
+     background-color: green;
+     border: none;
+     color: white;
+ }
+
+ .snake,
+ .food {
+     position: absolute;
+     width: 20px;
+     height: 20px;
+ }
+
+ .snake {
+     background-color: lime;
+ }
+
+ .food {
+     background-color: red;
+ }
